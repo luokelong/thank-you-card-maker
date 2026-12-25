@@ -1,0 +1,8 @@
+{
+  "name": "Thank You Card Maker",
+  "description": "Customize card layouts, messages, motifs & print styles to create 100% vector printable thank you cards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
