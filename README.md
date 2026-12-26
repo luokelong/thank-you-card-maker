@@ -1,5 +1,8 @@
 # Thank You Card Maker
 
+> This project is a branch tool of **[Print-Ready Tools: Turn Any Idea Into a Form-based Vector PDF Generator](https://printreadytool.com/)**. Visit [https://printreadytool.com/](https://printreadytool.com/) to explore more Form-based and Vector-based PDF Generators.
+
+
 > Customize card layouts, messages, motifs & print styles
 
 Create refined, press-ready custom thank you cards in seconds right from your browser—no design software required. **Thank You Card Maker** lets you switch effortlessly between multi-up flat and folded card layouts, personalize heartfelt messages with occasion presets, pair pure-vector calligraphy or classic typography with minimalist botanical accents, preview curated print styles in real time, and download a crisp 100% vector PDF for home or print-shop cardstock.
